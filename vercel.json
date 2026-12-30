@@ -1,0 +1,6 @@
+{
+  "functions": {
+    "api/index.js": { "includeFiles": "node_modules/@fontsource/poppins/files/**" }
+  },
+  "rewrites": [{ "source": "/(.*)", "destination": "/api" }]
+}

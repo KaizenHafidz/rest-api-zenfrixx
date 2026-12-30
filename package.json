@@ -1,0 +1,13 @@
+{
+  "name": "zenfrix-api",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "start": "node api/index.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@fontsource/poppins": "^5.0.0",
+    "@napi-rs/canvas": "^0.1.53",
+    "express": "^4.21.0",
+    "qrcode": "^1.5.4"
+  }
+}
